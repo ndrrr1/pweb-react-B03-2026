@@ -27,7 +27,6 @@ Frontend React untuk mengelola pencarian magang dari eksplorasi lowongan, pengir
 10. [Pembuktian soal 7 — Statistik dan comparator](#10-pembuktian-soal-7--statistik-dan-comparator)
 11. [Urutan 10 testcase sesuai modul](#11-urutan-10-testcase-sesuai-modul)
 12. [Pembuktian React, hooks, dan hasil pemeriksaan](#12-pembuktian-react-hooks-dan-hasil-pemeriksaan)
-13. [Upload GitHub dan penanganan kendala](#13-upload-github-dan-penanganan-kendala)
 
 ## 1. Cara menjalankan dari awal
 
@@ -802,32 +801,3 @@ Sesi antarmuka berikutnya menghasilkan 23 screenshot aktual. Bukti ini menunjukk
 - Data contoh pada screenshot tersimpan pada browser dokumentasi. Pengguna yang membuka project pada browser baru akan memulai dengan skill default dan daftar lamaran kosong.
 - Fitur bonus seperti export/import dan dark mode tidak disertakan dalam cakupan fitur yang didokumentasikan.
 
-## 13. Upload GitHub dan penanganan kendala
-
-### 13.1 Agar README dan screenshot muncul di GitHub
-
-1. Ekstrak ZIP terbaru.
-2. Buat repository **public** bernama **pweb-react-p01-2026**.
-3. Upload **isi folder project** ke root repository, termasuk README.md, source, konfigurasi, dokumentasi, dan **folder docs/screenshots/**.
-4. Pastikan README.md langsung berada di root, bukan di dalam satu folder tambahan.
-5. Commit perubahan dan buka README di halaman repository. Tautan source dan gambar memakai path relatif sehingga mengikuti isi repository.
-6. Kumpulkan URL melalui [form pengumpulan pada soal](https://its.id/m/SubmitPemweb2026).
-
-File README yang diunduh sendiri membutuhkan folder screenshot tersebut pada posisi yang sama. ZIP terbaru sudah memuat pasangan README dan seluruh gambar. Panduan GitHub lengkap: [UPLOAD_GITHUB.md](UPLOAD_GITHUB.md).
-
-### 13.2 Troubleshooting
-
-| Gejala | Langkah |
-| --- | --- |
-| node/npm tidak dikenali | Pasang Node.js lalu buka ulang VS Code dan terminal |
-| npm.ps1 diblokir | Gunakan npm.cmd atau terminal Command Prompt |
-| ENOENT package.json | Masuk ke folder yang langsung berisi package.json |
-| Vite belum tersedia | Jalankan npm ci dari folder project |
-| Remotive error | Klik Coba lagi atau Pakai data lokal |
-| Hanya dua lowongan terlihat | Klik Lihat semua lowongan |
-| Data berbeda setelah pindah alamat | Gunakan browser, hostname, dan port yang sama |
-| Offer comparator kosong | Siapkan dua lamaran berstatus OFFER dan gaji positif |
-| Status akhir tidak memiliki pilihan | OFFER/REJECTED final sesuai aturan |
-| Gambar README tidak tampil | Upload folder docs/screenshots/ beserta isi JPG dan pertahankan nama file |
-
-Seluruh anggota perlu memahami bagian yang dikerjakan serta siap menjelaskan state, hooks, dan modifikasi kecil saat mini live coding. Revisi requirement yang diumumkan asisten tetap menjadi acuan tugas.
