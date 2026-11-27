@@ -1,0 +1,199 @@
+{
+  "jobs": [
+    {
+      "id": 1001,
+      "title": "Frontend Intern",
+      "company_name": "Nusantara Cloud",
+      "category": "Pengembangan web",
+      "candidate_required_location": "Surabaya (Hybrid)",
+      "salary": "Rp4.500.000 / bulan",
+      "tags": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Docker"
+      ]
+    },
+    {
+      "id": 1002,
+      "title": "UI Engineer Intern",
+      "company_name": "Lintas Digital",
+      "category": "Desain antarmuka",
+      "candidate_required_location": "Indonesia (Remote)",
+      "salary": "Rp4.000.000 / bulan",
+      "tags": [
+        "React",
+        "CSS",
+        "Figma"
+      ]
+    },
+    {
+      "id": 1003,
+      "title": "Data Analyst Intern",
+      "company_name": "Kreasi Data",
+      "category": "Analisis data",
+      "candidate_required_location": "Jakarta (Hybrid)",
+      "salary": "Rp3.500.000 / bulan",
+      "tags": [
+        "SQL",
+        "Excel",
+        "Python"
+      ]
+    },
+    {
+      "id": 1004,
+      "title": "Product Design Intern",
+      "company_name": "Awan Studio",
+      "category": "Desain antarmuka",
+      "candidate_required_location": "Bandung (Remote)",
+      "salary": "Rp4.500.000 / bulan",
+      "tags": [
+        "Figma",
+        "Prototyping",
+        "UX Research"
+      ]
+    },
+    {
+      "id": 1005,
+      "title": "Backend Intern",
+      "company_name": "Ruang Teknologi",
+      "category": "Pengembangan web",
+      "candidate_required_location": "Yogyakarta (Onsite)",
+      "salary": "Rp5.500.000 / bulan",
+      "tags": [
+        "Node.js",
+        "SQL",
+        "Git"
+      ]
+    },
+    {
+      "id": 1006,
+      "title": "Full Stack Intern",
+      "company_name": "Garuda FinTech",
+      "category": "Pengembangan web",
+      "candidate_required_location": "Jakarta (Hybrid)",
+      "salary": "Rp3.500.000 / bulan",
+      "tags": [
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "Git"
+      ]
+    },
+    {
+      "id": 1007,
+      "title": "QA Intern",
+      "company_name": "Bintang Commerce",
+      "category": "Pengujian",
+      "candidate_required_location": "Malang (Remote)",
+      "salary": "Rp4.500.000 / bulan",
+      "tags": [
+        "Testing",
+        "Playwright",
+        "Git"
+      ]
+    },
+    {
+      "id": 1008,
+      "title": "Android Intern",
+      "company_name": "Layar Digital",
+      "category": "Mobile",
+      "candidate_required_location": "Bandung (Hybrid)",
+      "salary": "Rp5.500.000 / bulan",
+      "tags": [
+        "Kotlin",
+        "Android",
+        "Git"
+      ]
+    },
+    {
+      "id": 1009,
+      "title": "Cloud Intern",
+      "company_name": "Lintang Komputasi",
+      "category": "Infrastruktur",
+      "candidate_required_location": "Surabaya (Hybrid)",
+      "salary": "Rp3.500.000 / bulan",
+      "tags": [
+        "AWS",
+        "Linux",
+        "Docker"
+      ]
+    },
+    {
+      "id": 1010,
+      "title": "DevOps Intern",
+      "company_name": "Saku Sistem",
+      "category": "Infrastruktur",
+      "candidate_required_location": "Batam (Onsite)",
+      "salary": "Rp4.500.000 / bulan",
+      "tags": [
+        "Linux",
+        "Git",
+        "Docker"
+      ]
+    },
+    {
+      "id": 1011,
+      "title": "GIS Intern",
+      "company_name": "Peta Kota",
+      "category": "Analisis data",
+      "candidate_required_location": "Semarang (Hybrid)",
+      "salary": "Rp5.500.000 / bulan",
+      "tags": [
+        "QGIS",
+        "SQL",
+        "Python"
+      ]
+    },
+    {
+      "id": 1012,
+      "title": "Web Accessibility Intern",
+      "company_name": "Simpul Media",
+      "category": "Pengembangan web",
+      "candidate_required_location": "Indonesia (Remote)",
+      "salary": "Rp3.500.000 / bulan",
+      "tags": [
+        "CSS",
+        "HTML",
+        "WCAG"
+      ]
+    },
+    {
+      "id": 1013,
+      "title": "UX Research Intern",
+      "company_name": "Bumi Digital",
+      "category": "Desain antarmuka",
+      "candidate_required_location": "Depok (Hybrid)",
+      "salary": "Rp4.500.000 / bulan",
+      "tags": [
+        "Figma",
+        "UX Research"
+      ]
+    },
+    {
+      "id": 1014,
+      "title": "iOS Intern",
+      "company_name": "Teras Aplikasi",
+      "category": "Mobile",
+      "candidate_required_location": "Denpasar (Onsite)",
+      "salary": "Rp5.500.000 / bulan",
+      "tags": [
+        "Swift",
+        "Git"
+      ]
+    },
+    {
+      "id": 1015,
+      "title": "Data Engineering Intern",
+      "company_name": "Kawan Belajar",
+      "category": "Analisis data",
+      "candidate_required_location": "Makassar (Hybrid)",
+      "salary": "Rp3.500.000 / bulan",
+      "tags": [
+        "Python",
+        "ETL",
+        "SQL"
+      ]
+    }
+  ]
+}
