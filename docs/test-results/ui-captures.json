@@ -1,0 +1,149 @@
+{
+  "source": "Production build of current project; screenshots captured through the browser UI.",
+  "build_files": {
+    "assets/index-BbHJqRWa.css": "330657f8bb72abc37060dfcf02fcaa7a8adf503bdd9e490a94a50959665be21d",
+    "assets/index-D2ItamNT.js": "7cc27213c44a8e3f5c1c5808bd632f6006d8c9e1e240f88b294f0ca26648ca22",
+    "index.html": "f752a256be658f8b25f5ddffd1a20d456303e044b083466dd35a9fa21b762f1d",
+    "magang-fallback.json": "39c44585bb96da113e438892ad692e3c4cf63e281cda3c74a195f739fa5ff086"
+  },
+  "screenshots": [
+    {
+      "file": "docs/screenshots/01-eksplorasi-awal.jpg",
+      "width": 1363,
+      "height": 1009,
+      "sha256": "9602d9bba3c06c87c59ebfdf610fce3b5a4e63bed7f4ef54348f38af634bbf43"
+    },
+    {
+      "file": "docs/screenshots/02-skill-docker.jpg",
+      "width": 1348,
+      "height": 975,
+      "sha256": "5cac6c3c4313ce63c6f4b7d411beaf288233c460eeeb18c903f41baea6288a43"
+    },
+    {
+      "file": "docs/screenshots/03-wishlist-tersimpan.jpg",
+      "width": 1348,
+      "height": 975,
+      "sha256": "2a7ecf7f200188a4ed9869927b6417d0adcd76de959287bb82601fde5027b87c"
+    },
+    {
+      "file": "docs/screenshots/04-validasi-duplikat.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "a074537b71510afab7f3d95af1c39b24a191991c93087df6ff9a8ebd9ac8fb00"
+    },
+    {
+      "file": "docs/screenshots/05-form-applied-dan-focus.jpg",
+      "width": 1348,
+      "height": 1028,
+      "sha256": "c61d8583c1987338fbf77d9dba6a197fb836bff5e6be2e90f2832072c800fe3e"
+    },
+    {
+      "file": "docs/screenshots/06-simulasi-ghosting.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "1a8ce0062ccd1f3ccab1ef614483b0cecd0fd21cf8cab0cc7051f5e8ea1ee3a0"
+    },
+    {
+      "file": "docs/screenshots/07-war-room.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "49ab4b89c81019a5d0bd6e75d7c35bc52bd8f0d6f8d515d368246e1a52197cad"
+    },
+    {
+      "file": "docs/screenshots/08-filter-ghosting.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "af2d7eea40dfb2ca7620a2c3a854084fdbe8d98ee2214d640ef9db2d542ac557"
+    },
+    {
+      "file": "docs/screenshots/09-transisi-applied.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "ec4fa7d1f6b2f6641e72489631841857fb279adca41316017c56580bded815c5"
+    },
+    {
+      "file": "docs/screenshots/10-checklist-progress.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "11963ea035d1342c150349d2930a57d192cb798a9829893145940c044f9bd130"
+    },
+    {
+      "file": "docs/screenshots/11-activity-log.jpg",
+      "width": 1348,
+      "height": 952,
+      "sha256": "adbe5020cf54dece67ed4d476e122df7f34ee4113c1722c6aa164f3b4b844bdd"
+    },
+    {
+      "file": "docs/screenshots/12-timer-interview.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "b6601e918b6ae7533d816121d87c11e474fd4f624d1f2e16fd04d681afe75155"
+    },
+    {
+      "file": "docs/screenshots/13-timer-setelah-unmount.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "69d70333ab255b28930a217fd7f9d9d25ed20622be93a29e69cc2034d65ac87a"
+    },
+    {
+      "file": "docs/screenshots/14-checklist-setelah-refresh.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "3a1cc3388c9c3f7d4c0d6f61a6d9acb7ef866f7ee28dfe53c06a0d362a50286d"
+    },
+    {
+      "file": "docs/screenshots/15-bentrok-interview.jpg",
+      "width": 1348,
+      "height": 982,
+      "sha256": "23bff1c28c8ea6125a7c86956991e150e367e50cc3b673da60a54f349c0eb986"
+    },
+    {
+      "file": "docs/screenshots/16-bentrok-saat-filter.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "a854b7d5c45eff49e279775097f083969b2d382e50374e4e8d31bc3103ce216d"
+    },
+    {
+      "file": "docs/screenshots/17-toast-undo.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "bd93e1984e71d3e233c637d91e2ce004e013917c39172389915efe13bca7344c"
+    },
+    {
+      "file": "docs/screenshots/18-lamaran-setelah-undo.jpg",
+      "width": 1348,
+      "height": 948,
+      "sha256": "6399aec78161ce421df836c071e29b8a486607bf300db8378676c4db50353220"
+    },
+    {
+      "file": "docs/screenshots/19-comparator-kosong.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "b950b7a2f919fdf8ec36192bf47a648b2673e4aacb2803745a08ca1ab08f8a4f"
+    },
+    {
+      "file": "docs/screenshots/20-statistik-comparator.jpg",
+      "width": 1348,
+      "height": 1008,
+      "sha256": "a668e0cbc83c0e40ff39ad9e6f93d09d63bae32797f938616c5c03d36ef6c24a"
+    },
+    {
+      "file": "docs/screenshots/21-search-debounce.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "e04e356eeb8b26d7fe810e35910c3a1841c73206c284e3579b14f67ab438c61d"
+    },
+    {
+      "file": "docs/screenshots/22-empty-state.jpg",
+      "width": 1363,
+      "height": 936,
+      "sha256": "b61272952926bce7d511ac8d173b15b95aeae84ed7e50759d37f1144f2eeee1f"
+    },
+    {
+      "file": "docs/screenshots/23-live-api.jpg",
+      "width": 1348,
+      "height": 1033,
+      "sha256": "a5bb931dcc3864f002b60cf2a7f3b8cf663522a8cfa89173f5837055477d5ebc"
+    }
+  ]
+}
